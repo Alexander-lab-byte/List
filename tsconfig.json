@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/_components/adder.jsx"  ],
   "exclude": ["node_modules"]
 }
